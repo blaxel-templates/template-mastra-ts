@@ -13,9 +13,9 @@
     "build": "tsc"
   },
   "dependencies": {
-    "@blaxel/core": "0.3.51",
-    "@blaxel/mastra": "0.3.51",
-    "@blaxel/telemetry": "0.3.51",
+    "@blaxel/core": "0.3.52",
+    "@blaxel/mastra": "0.3.52",
+    "@blaxel/telemetry": "0.3.52",
     "@mastra/core": "1.76.0",
     "fastify": "^5.6.1"
   },
